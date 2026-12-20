@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jopolo — Sparkling Botanical Soda</title><meta name="description" content="Jopolo: grab, shake and mix a 12-pack of sparkling botanical soda in a live 3D drink.">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+</head><body>
+<header><a class="logo" href="#">JOPOLO</a><nav><a href="#flavours">Flavours</a><a href="#fridge">Fridge 12-pack</a></nav><button id="cartBtn" class="pill">Fridge <span id="cartCount">0</span>/12</button></header>
+<main>
+<section class="hero" id="hero"><div class="giant" aria-hidden="true"><span class="giant-brand">JOPOLO</span><span class="giant-flavour" id="giantFlavour">RHUBARB</span></div><div class="flood" id="flood" aria-hidden="true"></div>
+ <div class="copy"><p class="eyebrow">Sparkling botanical soda</p><h1 id="flavourName">Rhubarb<br>&amp; Pink Pepper</h1>
+ <p id="flavourNotes" class="notes">Tart rhubarb, warm pink pepper, a dry fizzy finish.</p><p id="flavourStatus" class="sr-only" aria-live="polite"></p>
+ <div class="actions"><button id="addBtn" class="primary">Add to fridge · ₹99</button><button id="shakeBtn" class="ghost">Shake it</button></div>
+ <div id="swatches" role="group" aria-label="Flavour swatches"></div><p class="hint">Drag the can to spin &amp; throw it. Switch flavour — the whole drink floods.</p></div>
+ <div class="stage"><div class="botanicals" aria-hidden="true"><span class="botanical botanical--one"></span><span class="botanical botanical--two"></span><span class="botanical botanical--three"></span></div><canvas id="scene" aria-label="3D Jopolo soda can floating in a sparkling drink. Drag to spin."></canvas><div id="fallback" hidden>3D needs WebGL — flavours and fridge still work below.</div><div class="badge">LIVE 3D<br><span>grab · throw · shake</span></div></div>
+</section>
+<div class="marquee" aria-hidden="true"><span>GRAB IT ✦ SHAKE IT ✦ MIX 12 ✦ NO SUGAR RUSH ✦ ALL FIZZ ✦ GRAB IT ✦ SHAKE IT ✦ MIX 12 ✦ NO SUGAR RUSH ✦ ALL FIZZ ✦&nbsp;</span></div>
+<section id="flavours" class="flavours" role="group" aria-label="Choose a soda flavour"></section>
+<section id="fridge" class="fridge">
+ <div><h2>Your fridge 12-pack</h2><p>Mix any flavours. Demo store — no payment taken.</p><div id="slots" class="slots" aria-live="polite"></div></div>
+ <aside><p class="totalLabel">Total</p><p class="total" id="total">₹0</p><p id="fridgeMsg">Add 12 cans to fill the fridge.</p>
+ <button id="checkoutBtn" class="primary" disabled>Checkout (demo)</button><button id="clearBtn" class="ghost dark">Clear fridge</button></aside>
+</section>
+<footer>Jopolo — original demo build. No sugar rush, all fizz.</footer>
+</main><script type="module" src="app.js"></script></body></html>

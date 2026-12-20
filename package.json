@@ -1,0 +1,1 @@
+{"engines":{"node":">=20"},"name":"jopolo-soda","private":true,"scripts":{"test":"node --test tests/*.test.mjs"},"type":"module"}
